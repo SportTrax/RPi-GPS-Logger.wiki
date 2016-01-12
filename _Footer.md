@@ -1,1 +1,1 @@
-© Sport Trax 2016.
+© Copyright Sport Trax 2016. The RPi GPS Logger uses Python-based modules and libraries which are not affiliated with the owners nor content creators of such libraries.
